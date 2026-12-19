@@ -1,6 +1,6 @@
 # kirankadam.in
 
-A personal professional website and technical knowledge hub for Kiran Kadam — IT Administrator, Network Engineer, Cybersecurity Enthusiast, AI Explorer, IoT Developer, and Google Workspace Administrator.
+Personal website of Kiran Kadam, IT hardware and network engineer. Practical IT for schools, colleges and small offices in India.
 
 ## Stack
 
@@ -36,14 +36,21 @@ kirankadam.in/
 - Sticky navigation with mobile hamburger menu
 - Scroll animations, back-to-top button
 - SEO meta tags, Open Graph, Twitter Cards
-- JSON-LD structured data (Person, WebSite, Blog)
+- JSON-LD structured data (Person, WebSite, Blog, Article)
 - Accessible semantic HTML with skip links and ARIA labels
 - Reusable header/footer rendered via JavaScript
-- Placeholder content for articles, categories, tools, and testimonials
+- Blog search and topic filter (`/blog.html?category=windows`, `/blog.html?q=ai`)
+
+## Editing the Site
+
+- **Email, WhatsApp, LinkedIn, YouTube:** fill in `SITE` at the top of `js/script.js`. Empty items stay hidden.
+- **Hidden sections:** search the HTML for `HIDDEN` and remove the comment marks to show them.
+- **Google Analytics:** search for `G-XXXXXXXXXX` in every page's `<head>`.
+- **New article:** add the page to `posts/`, a card to `blog.html` (with `data-category`), and an entry to `sitemap.xml`.
 
 ## Local Preview
 
-Open `index.html` directly in a browser, or serve the folder locally:
+Serve the folder locally (the menu links need a server, so opening the file directly is not enough):
 
 ```bash
 python -m http.server 8000

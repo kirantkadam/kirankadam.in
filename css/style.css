@@ -973,6 +973,29 @@ body.nav-open .hamburger::after {
   margin-bottom: 0.75rem;
 }
 
+.article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.article-content th,
+.article-content td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--text-muted);
+}
+
+.article-content th {
+  background: var(--surface-elevated);
+  color: var(--text-heading);
+}
+
 /* Table of Contents */
 .toc {
   background: var(--surface);

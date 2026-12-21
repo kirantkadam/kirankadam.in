@@ -122,6 +122,7 @@
           <div>
             <h3 class="footer-heading">Topics</h3>
             <ul class="footer-links">
+              <li><a href="/blog.html?category=backup">Backup</a></li>
               <li><a href="/blog.html?category=windows">Windows</a></li>
               <li><a href="/blog.html?category=ai-tools">AI Tools</a></li>
             </ul>
